@@ -8,7 +8,7 @@
 
 > The diagram above depicts the basic virtual lab network that I will be working with this semester. 
 
-During this semester, I will be configuring systems within the Student - `10.0.5.0/24` network. Additionally, a `SYS-255 WAN IP` was given to me by the instructor which will provide internet access into my student network.
+During this semester, I will be configuring systems within the Student - `10.0.5.0/24` network. Additionally, a `SYS-255 WAN IP` was given to me by the instructor which will provide internet access into my student network via my pfSense firewall/router.
 
 ===
 
