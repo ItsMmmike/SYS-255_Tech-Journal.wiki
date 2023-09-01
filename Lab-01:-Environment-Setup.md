@@ -12,6 +12,8 @@ In this lab, one of the first objectives is to set up a pfSense router to act as
 
 * When setting up a pfSense router in vSphere, make sure to add in the necessary network adapters for the WAN and LAN connections (This can be done by: Selecting a VM > "Edit Settings" > "Add New Device" > "Network Adapter" > Select correct network for adapter > Click "OK")
 
+(Screenshot)
+Figure 2: Screenshot showing the "Add New Device" drop-down menu for adding an additional network adapter and my newly created network adapter. (reword this)
 
 Additional documentation for installing a pfSense firewall/router can be found [here](https://docs.netgate.com/pfsense/en/latest/?_gl=1*163lny5*_ga*MjgxNjIxNDI5LjE2OTM1ODAyOTQ.*_ga_TM99KBGXCB*MTY5MzYwMzE1Ny4yLjEuMTY5MzYwMzIzNS41NC4wLjA.).
 
