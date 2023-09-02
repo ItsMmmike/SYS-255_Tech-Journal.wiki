@@ -92,7 +92,7 @@ In a Linux terminal, the ping command will continue indefinitely unless you `Ctr
 
 ### Tracert Command Info - (Specifying Number of Hops to run)
 
-The `tracert` command is typically used in the Windows cmd terminal in order to trace the router path between a host system and its destination by sending packets and measuring its delay in transit. This tool is useful for troubleshooting any network issues between your system and its destination.
+The `tracert` command is typically used in the Windows cmd terminal and PowerShell in order to trace the router path between a host system and its destination by sending packets and measuring its delay in transit. This tool is useful for troubleshooting any network issues between your system and its destination.
 
 In order to specify the number of hops to run in a tracert, we use the `-h <Max_Hop_Count>` option:
 * (Ex. >> `tracert -h` <`Number_of_Hops`> <`IP_Address`> )
