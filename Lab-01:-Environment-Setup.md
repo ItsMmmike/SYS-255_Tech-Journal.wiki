@@ -42,11 +42,14 @@ In order to reassign our network adapters, select `Option (1)` in the pfSense te
 
 Next, we are going to configure the IP address for each of our WAN and LAN interfaces. To do so, select `Option (2)` in the pfSense terminal and select the interface number to be configured.
 
+ToDo:
+
 * (Explain process on how to configure each interface for the lab)
 
 * (Include snapshot here showing the configured interface IPs for both WAN and LAN adapters)
 
 ***
+ToDo:
 
 * (Provide a brief blurb explaining how the pfSense firewall/router's GUI web interface is now accessible via the LAN IP)
 
@@ -69,6 +72,10 @@ Additional documentation for installing a pfSense firewall/router can be found [
 ***
 
 ### How to create a Local Admin Account on Windows 10
+
+ToDo:
+
+* (Provide Account Creation Inst. here)
 
 ***
 
