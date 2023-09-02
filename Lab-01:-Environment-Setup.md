@@ -81,4 +81,6 @@ However we can specify the number of sent pings via the `-n` option/flag, the sy
 In a Linux terminal, the ping command will continue indefinitely unless you `Ctrl + C` to stop pinging the target IP. To specify the number of pings sent in the Linux cmd terminal, use the `-c` flag:
 * (Ex. >> `ping -c` <`Number_of_Pings, Integer`> <`IP_Address`> )
 
+***
+
 ## Any Problems?
