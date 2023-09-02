@@ -12,6 +12,8 @@ In this lab, one of the first objectives is to set up a pfSense router to act as
 
 > Figure 1: Screenshot showing the pfSense firewall/router to be configured
 
+***
+
 When setting up a pfSense router in vSphere, make sure to add in the necessary network adapters for the WAN and LAN connections (This can be done by: Selecting a VM > "Edit Settings" > "Add New Device" > "Network Adapter" > Select correct network for adapter > Click "OK")
 
 
@@ -20,9 +22,63 @@ When setting up a pfSense router in vSphere, make sure to add in the necessary n
 
 > Figure 2: Screenshot showing the "Add New Device" drop-down menu for adding an additional network adapter and my newly created network adapter.
 
+***
+
+After setting up our network interfaces, we can then power on the VM with the pfSense firewall/router installed and configure our network interfaces + IP.
+* Note: When configuring network interfaces in the pfSense terminal, we can use the MAC address of the installed network interfaces to help identity each adapter.
+
+In order to reassign our network adapters, select `Option (1)` in the pfSense terminal.
+* Additionally, in this lab we configured the following for each interface:
+> * "Don't configure VLANs"
+> * "Changed WAN interface to `em0`"
+> * "Changed LAN interface to `em1`"
+> * "Select `ENTER` if prompted for the optional interface"
+
+![image](https://github.com/ItsMmmike/SYS-255_Tech-Journal/assets/113321364/41b61c54-f612-4440-ba32-13c85b4860e6)
+
+> Figure 3: Screenshot of me successfully changing the network interface assignment.
+
+***
+
+Next, we are going to configure the IP address for each of our WAN and LAN interfaces. To do so, select `Option (2)` in the pfSense terminal and select the interface number to be configured.
+
+* (Explain process on how to configure each interface for the lab)
+
+* (Include snapshot here showing the configured interface IPs for both WAN and LAN adapters)
+
+***
+
+* (Provide a brief blurb explaining how the pfSense firewall/router's GUI web interface is now accessible via the LAN IP)
+
+* (>> Screenshot here + caption showing the URL for the pfSense firewall/router webConfigurator GUI after configuring the IP for the LAN adapter)
+
+***
+
+Screenshots??
+
+
+![image](https://github.com/ItsMmmike/SYS-255_Tech-Journal/assets/113321364/4acd2304-4535-4fdf-ae73-53f88940cc4c)
+
+![image](https://github.com/ItsMmmike/SYS-255_Tech-Journal/assets/113321364/c360bcaf-1f0f-43e2-bba9-9c5016807ffd)
+
+
+***
 
 Additional documentation for installing a pfSense firewall/router can be found [here](https://docs.netgate.com/pfsense/en/latest/?_gl=1*163lny5*_ga*MjgxNjIxNDI5LjE2OTM1ODAyOTQ.*_ga_TM99KBGXCB*MTY5MzYwMzE1Ny4yLjEuMTY5MzYwMzIzNS41NC4wLjA.).
 
 ***
+
+### How to create a Local Admin Account on Windows 10
+
+***
+
+### Ping Command Info - (Specifying Number of Pings)
+
+In the Windows 10 command line and PowerShell, when you run "ping <IP_Address>", it will ping the target IP a default amount of 4 times.
+However we can specify the number of sent pings via the `-n` option/flag, the syntax works in windows cmd as follows:
+* (Ex. >> `ping -n` <`Number_of_Pings, Integer`> <`IP_Address`> )
+
+In a Linux terminal, the ping command will continue indefinitely unless you `Ctrl + C` to stop pinging the target IP. To specify the number of pings sent in the Linux cmd terminal, use the `-c` flag:
+* (Ex. >> `ping -c` <`Number_of_Pings, Integer`> <`IP_Address`> )
 
 ## Any Problems?
