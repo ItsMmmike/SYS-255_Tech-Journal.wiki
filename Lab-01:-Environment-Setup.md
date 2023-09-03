@@ -117,3 +117,4 @@ In order to specify the number of hops to run in a tracert, we can use the `-h <
 ***
 
 ## Any Problems?
+N/A - (Did not encounter any significant problems in this lab)
