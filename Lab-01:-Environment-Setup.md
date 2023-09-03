@@ -44,38 +44,32 @@ Next, we are going to configure the IP address for each of our WAN and LAN inter
 
 For each interface:
 * Don't use DHCP
-* input the IP address for the interface (use CIDR notation)
-
-* (Include snapshot here showing the configured interface IPs for both WAN and LAN adapters)
-
-***
-ToDo:
-
-* (Provide a brief blurb explaining how the pfSense firewall/router's GUI web interface is now accessible via the LAN IP)
-
-* (>> Screenshot here + caption showing the URL for the pfSense firewall/router webConfigurator GUI after configuring the IP for the LAN adapter)
-
-***
-
-Screenshots??
-
-
-![image](https://github.com/ItsMmmike/SYS-255_Tech-Journal/assets/113321364/4acd2304-4535-4fdf-ae73-53f88940cc4c)
+* Input the IP address for the interface (use CIDR notation)
+* If configuring the WAN, input the IPv4 address of the upstream gateway. For LAN, press `ENTER` for none.
+* Don't configure IPv6 or DHCP6
+* Don't revert to HTTP
 
 ![image](https://github.com/ItsMmmike/SYS-255_Tech-Journal/assets/113321364/c360bcaf-1f0f-43e2-bba9-9c5016807ffd)
+
+> Figure 4: Screenshot showing the configured interface IPs for both WAN and LAN adapters.
+
+***
+
+After configuring everything necessary in the pfSense terminal, we can then access the firewall/router's GUI web interface on wks01 via the LAN IP.
+
+![image](https://github.com/ItsMmmike/SYS-255_Tech-Journal/assets/113321364/46616a7d-5117-4a2d-91e1-05441f880d9b)
+
+> Figure 5: Screenshot showing the URL for the pfSense firewall/router webConfigurator GUI after reconfiguring the IP for the LAN adapter.
+
+* **Note: The default credentials for pfsense are "admin" and "pfsense", be sure to change this after completing the initial setup!
+
+Additional steps for completing the pfsense firewall/router GUI config include:
+* 
 
 
 ***
 
 Additional documentation for installing a pfSense firewall/router can be found [here](https://docs.netgate.com/pfsense/en/latest/?_gl=1*163lny5*_ga*MjgxNjIxNDI5LjE2OTM1ODAyOTQ.*_ga_TM99KBGXCB*MTY5MzYwMzE1Ny4yLjEuMTY5MzYwMzIzNS41NC4wLjA.).
-
-***
-
-### How to create a Local Admin Account on Windows 10
-
-ToDo:
-
-* (Provide Account Creation Inst. here)
 
 ***
 
