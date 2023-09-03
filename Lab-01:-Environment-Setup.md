@@ -14,6 +14,10 @@ In this lab, one of the first objectives is to set up a pfSense router to act as
 
 ***
 
+Additional documentation for installing a pfSense firewall/router can be found [here](https://docs.netgate.com/pfsense/en/latest/?_gl=1*163lny5*_ga*MjgxNjIxNDI5LjE2OTM1ODAyOTQ.*_ga_TM99KBGXCB*MTY5MzYwMzE1Ny4yLjEuMTY5MzYwMzIzNS41NC4wLjA.).
+
+***
+
 When setting up a pfSense router in vSphere, make sure to add in the necessary network adapters for the WAN and LAN connections (This can be done by: Selecting a VM > "Edit Settings" > "Add New Device" > "Network Adapter" > Select correct network for adapter > Click "OK")
 
 
@@ -61,15 +65,14 @@ After configuring everything necessary in the pfSense terminal, we can then acce
 
 > Figure 5: Screenshot showing the URL for the pfSense firewall/router webConfigurator GUI after reconfiguring the IP for the LAN adapter.
 
-* **Note: The default credentials for pfsense are "admin" and "pfsense", be sure to change this after completing the initial setup!
+* **Note: The default credentials for pfSense are "admin" and "pfsense", be sure to change this after completing the initial setup!
 
-Additional steps for completing the pfsense firewall/router GUI config include:
-* 
+Upon first login into the pfSense Web GUI, we will go through the Basic System Wizard to complete the remaining setup for our firewall/router. Additional steps completing the firewall/router GUI config include:
 
+* `General Information` >> Configure "`Hostname`", "`Domain`" and "`Primary DNS`"
+* `Configure WAN Interface` >> For `RFC1918 Networks`, Uncheck "`Block private networks from entering via WAN`" (**See tech terms for more info)
+* `System/User Manager` >> `Set Root Password`
 
-***
-
-Additional documentation for installing a pfSense firewall/router can be found [here](https://docs.netgate.com/pfsense/en/latest/?_gl=1*163lny5*_ga*MjgxNjIxNDI5LjE2OTM1ODAyOTQ.*_ga_TM99KBGXCB*MTY5MzYwMzE1Ny4yLjEuMTY5MzYwMzIzNS41NC4wLjA.).
 
 ***
 
