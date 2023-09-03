@@ -97,5 +97,26 @@ The `tracert` command is typically used in the Windows cmd terminal and PowerShe
 In order to specify the number of hops to run in a tracert, we can use the `-h <Max_Hop_Count>` option:
 * (Ex. >> `tracert -h` <`Number_of_Hops`> <`IP_Address`> )
 
+***
+
+## Useful Tech Terms
+
+### PFSense Router/Firewall
+
+* [PFSense](https://www.pfsense.org/ ) is a free open source Router/Firewall software distribution which is based on the FreeBSD operating system. This is useful since network technicians can use this to set up their own Router/Firewall, giving them more control over the setup of their router and firewall settings as well as allowing them to use/install PFSense on a wider range of hardware. I thought that this lab was interesting as I haven’t had much experience configuring PFSense firewalls before, and I found it helpful being able to get hands-on experience setting up the firewall.
+
+### RFC1918 Networks - (When setting up the PFSense firewall via web GUI)
+
+* After a brief search, I found that [RFC1918](https://www.techtarget.com/whatis/definition/RFC-1918) refers to the standard used to assign IP addresses within a private network (i.e. Private IP Addresses). In the context of this lab, I believe we choose to uncheck the RFC1918 Networks option to “Block private networks from entering via WAN” since our assigned WAN IP is within the Private IP range. By disabling this option, we would then be able to receive network traffic from the “SYS-255-WAN”. This would allow for internet and network connectivity within my student environment. I find it useful being able to see the reasoning behind each lab configuration since it helps to deepen my understanding on the topic.
+
+### Tracert - Syntax and Additional Information
+
+* Before completing this lab I was not as familiar with all of the additional options available for the “tracert” command. For example, I learned that you can set the max hop count using the “-h” option). Additionally while researching, I found that Microsoft provides useful documentation on how to use a variety of their Windows commands as well as syntax and examples on how to use them (which can be helpful as a reference/troubleshooting). Additional documentation for tracert can be found [here](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/tracert).
+
+
+
+
+
+***
 
 ## Any Problems?
