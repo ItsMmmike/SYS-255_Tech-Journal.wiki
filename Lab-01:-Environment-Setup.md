@@ -42,9 +42,9 @@ In order to reassign our network adapters, select `Option (1)` in the pfSense te
 
 Next, we are going to configure the IP address for each of our WAN and LAN interfaces. To do so, select `Option (2)` in the pfSense terminal and select the interface number to be configured.
 
-ToDo:
-
-* (Explain process on how to configure each interface for the lab)
+For each interface:
+* Don't use DHCP
+* input the IP address for the interface (use CIDR notation)
 
 * (Include snapshot here showing the configured interface IPs for both WAN and LAN adapters)
 
