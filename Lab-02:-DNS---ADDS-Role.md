@@ -34,9 +34,12 @@ In PowerShell/CMD, the `nslookup` command can be used to test if our Domain's DN
 * [NetBIOS](https://www.techtarget.com/searchnetworking/definition/NetBIOS) or Network Basic Input/Output System is a legacy network service that enables computers applications to communicate with each other over a LAN. NetBIOS was first developed in the 1980s by IBM and later picked up by Microsoft. Similarly to DNS, NetBIOS can be used to resolve names to IP. However, the main difference between the two is that DNS makes use of a hierarchical naming structure (allowing for more scalability, thus making it more useful/popular today), whereas NetBIOS can only be used within a LAN environment. In the case of configuring the ADDS Server, NetBIOS is still used in order to support backwards compatibility with older devices.
 
 ### "Promoting" an ADDS Server
+* 
 
 ### DRSM password- (What is this and how is this used to recover a domain's directory?)
-* DRSM or Directory Services Restore Mode is a 
+* DRSM or Directory Services Restore Mode is a utility that allows an administrator to boot up their Domain Controller similar to "Safe Mode" in the event that their AD data base needs to be repaired/recovered. This is particularly
+The DRSM password
+DRSM is similar to Windows Safe Mode, however this utility only works on 
 
 Additional information can be found [here](https://www.techtarget.com/searchwindowsserver/definition/Directory-Services-Restore-Mode-DSRM#:~:text=Directory%20Services%20Restore%20Mode%20(DSRM)%20is%20a%20Safe%20Mode%20boot,for%20Windows%20Server%20domain%20controllers.).
 
