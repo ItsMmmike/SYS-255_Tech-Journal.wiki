@@ -9,6 +9,11 @@ In this lab we install and configure a DNS and ADDS server within our vSphere st
 
 ***
 
+## Useful Tech Terms
+
+
+***
+
 ## Any Problems?
 
 N/A - (Did not encounter any significant problems in this lab)
