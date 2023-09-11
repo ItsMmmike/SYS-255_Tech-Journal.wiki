@@ -37,9 +37,7 @@ In PowerShell/CMD, the `nslookup` command can be used to test if our Domain's DN
 * In this lab, we promoted our ADDS server in order to make AD01 the [Domain Controller](https://www.solarwinds.com/resources/it-glossary/domain-controller) (DC) of my student domain. The process of Promoting an ADDS Server usually takes place after the initial setup of a new server, following the installation of the ADDS Role. The main benefit of promoting our ADDS server to a DC is so that we can create a new AD Forest/domain, which enables domain admins to centrally configure/manage user accounts and various other network resources. Another main benefit to having a DC is that it allows the domain admin to assign security groups and permissions helping to increase network security access for a given organization.
 
 ### DRSM password- (What is this and how is this used to recover a domain's directory?)
-* DRSM or Directory Services Restore Mode is a utility that allows an administrator to boot up their Domain Controller similar to "Safe Mode" in the event that their AD data base needs to be repaired/recovered. This is particularly
-The DRSM password
-DRSM is similar to Windows Safe Mode, however this utility only works on 
+* DRSM or Directory Services Restore Mode is a utility that allows an administrator to boot up their Domain Controller in the event that the AD data base needs to be repaired/recovered. DRSM is similar to Windows Safe Mode, however this utility only works on Windows Server Domain Controllers. Addtionally, the DRSM password is typically set when configuring a new Domain Controller and allows for an administrator to log into the server when booting with DRSM. DRSM is particularly useful for restoring an AD/AD Forest, especially if the AD is damaged and the Domain Admin is unable to log into the domain.
 
 Additional information can be found [here](https://www.techtarget.com/searchwindowsserver/definition/Directory-Services-Restore-Mode-DSRM#:~:text=Directory%20Services%20Restore%20Mode%20(DSRM)%20is%20a%20Safe%20Mode%20boot,for%20Windows%20Server%20domain%20controllers.).
 
