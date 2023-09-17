@@ -43,8 +43,7 @@ In order to configure this on our CentOS linux box, there are 2 methods:
 
 ### What is CentOS?
 
-* CentOS is an Open Source Linux distro based on RHEL (Red Hat Enterprise Linux). From my findings, this distro of Linux is popular in business IT applications due to its official support from the Red Hat software company which allowed its user base to enjoy
-At the time of writing this, Red Hat had announced that it would be discontinuing support for the
+* [CentOS](https://www.redhat.com/en/topics/linux/what-is-centos#what-is-centos) is an Open Source Linux distro based on RHEL (Red Hat Enterprise Linux). From my findings, this distro of Linux is popular in business IT applications due to its official support from the Red Hat software company which allowed its user base to enjoy a more stable OS and regular security updates. At the time of writing this, Red Hat had announced that it would be reaching end of life/discontinuing support for CentOS 7 (6/30/24) and CentOS 8 (12/31/21). In my opinion, I feel that this is rather unfortunate as the lack of official software support would mean that
 
 ### What is SSH
 
