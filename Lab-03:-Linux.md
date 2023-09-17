@@ -39,9 +39,9 @@ In order to configure this on our CentOS linux box, there are 2 methods:
 
 In order to view the command history in CentOS Linux:
 1. First log into a user account
-2. In the terminal, Type "`history` | head -n 10" (this should list the first 10 entries in your command history) 
+2. In the terminal, Type "`history` | head -n 10" --> (this should list the first 10 entries in your command history) 
 
-* Additional Note: Entries for the command history are stored in the `.bash_history` (hidden) file located in the user's home directory.
+> Additional Note: Entries for the command history are stored in the `.bash_history` (hidden) file located in the user's home directory.
 
 
 ***
