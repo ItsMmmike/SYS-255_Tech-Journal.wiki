@@ -37,6 +37,11 @@ In order to configure this on our CentOS linux box, there are 2 methods:
 
 ### How to view command history in Linux
 
+In order to view the command history in CentOS Linux:
+1. First log into a user account
+2. In the terminal, Type "`history` | head -n 10"
+
+
 ***
 
 ## Useful Tech Terms
@@ -51,6 +56,8 @@ In order to configure this on our CentOS linux box, there are 2 methods:
 ### History command
 
 ### Wheel User Group
+
+### What is the "man" command and how to use 
 
 ***
 
