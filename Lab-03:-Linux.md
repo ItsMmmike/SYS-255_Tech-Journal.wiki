@@ -97,13 +97,17 @@ In order to view the command history in CentOS Linux:
 * [SSH](https://www.techtarget.com/searchsecurity/definition/Secure-Shell#:~:text=SSH%2C%20also%20known%20as%20Secure,that%20implement%20the%20SSH%20protocol.) or "Secure Shell" is a network protocol that allows a system admin to remotely access a computer via shell. SSH is considered "Secure" since it uses encrypted communications between endpoints and allows for password/public key authentication onto remote systems. Additionally, SSH utilizes TCP Port 22 in order to facilitate communication between devices.
 
 ### History command
+* The `history` Linux command is used to view the history of bash shell commands executed by given user. The contents of a user's bash history can be found in the /home directory in a hidden file named "`.bash_history`". The syntax for the command works as follows: `history <intg._number>` --> (This command would allow a user to list the most recent specified number of bash commands executed on the current Linux system.
+One benefit to having a .bash_history file is that it can help a system administrator monitor for suspicious activity from a given user. However this also server as a potential security risk since if an attacker were to gain access to this file, they would be able to view a history of the saved commands run by the user.
 
-[link (rename this)](https://www.cyberciti.biz/faq/howto-clear-bash-history/#comments)
+
+Additional information on using the history command can be found [here](https://www.geeksforgeeks.org/history-command-in-linux-with-examples/).
 
 ### Wheel User Group
+* [Wheel](https://unix.stackexchange.com/questions/152442/what-is-the-significance-of-the-wheel-group) is a user group present on CentOS system. Based on my findings, this group is significant since users added to this group are able to gain access to admin privielages (which enables user to do similar tasks/activities to the root account). In order to assign users into this group, use the following command: `sudo usermod -aG wheel <username_here>`.
 
 ### What is the "man" command and how to use
-* The `man` or "manual" command is a type of Linux help tool that allows a user to view
+* The `man` or "manual" command is a type of Linux help tool that can be used to find more information on a given command by displaying a manual page (as long as the command has a supporting man page entry). This is especially useful for system administrators who may be troubleshooting a new or unfamiliar command and could benefit from a quick manual reference page for their given command. Additionally, the syntax for this command works as follows: "`man <name_of_command_here>`". More information on man can be found [here](https://www.geeksforgeeks.org/man-command-in-linux-with-examples/).
 
 ***
 
