@@ -1,5 +1,7 @@
 ## Summary
 
+In this assignment, I researched how to better secure SSH on a CentOS system by disabling Remote SSH access as the Root User.
+
 ***
 
 ## Useful Commands/Instructions
