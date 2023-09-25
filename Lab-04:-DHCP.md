@@ -2,11 +2,30 @@
 
 In this lab I configure the Linux DHCP service on “DHCP01” in order to better understand how this service works as well as how to install/manage this service within my network environment.
 
+### **== Page Currently WIP ==**
+
 ***
 
 ## Useful Commands/Instructions
 
-### (Commands/Instructions here)
+### How to install a DHCP server on CentOS
+
+In order to install the DHCP service onto our CentOS system, run the following command:
+* `sudo yum install dhcp`
+> **Note: If there is an option asking if this download is ok to install --> hit "`y`" + "`Enter`"
+
+
+### DHCP config file setup
+
+
+* (Add additional information on setting default + max lease time here)
+
+### Starting up and rebooting the DHCP Server
+In order to start up the DHCP Server, run the command:
+* `systemctl start dhcpd`
+
+
+### How to enable the DHCP service to start up on boot
 
 ***
 
