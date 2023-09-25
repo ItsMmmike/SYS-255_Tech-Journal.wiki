@@ -6,7 +6,8 @@ In this assignment, I researched how to better secure SSH on a CentOS system by 
 
 ## Useful Commands/Instructions
 
-### (Commands/Instructions here)
+### Disabling Root Remote Access to SSH
+In order to disable remote SSH access for the "root" user
 
 ***
 
