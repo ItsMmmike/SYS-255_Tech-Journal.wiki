@@ -27,6 +27,11 @@ In order to start up the DHCP Server, run the command:
 
 ### How to enable the DHCP service to start up on boot
 
+### Configuring a new firewall rule to allow DHCP traffic
+
+
+### Wireshark and DHCP
+
 ***
 
 ## Useful Tech Terms
