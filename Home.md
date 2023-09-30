@@ -11,3 +11,4 @@ This course introduces the ins and outs of local area networking and systems adm
 * ### [[Labs]]
 * ### [[Assignments]]
 * ### [[Notes & Documentation]]
+* ### [[Assessment Prep/Planning]]
