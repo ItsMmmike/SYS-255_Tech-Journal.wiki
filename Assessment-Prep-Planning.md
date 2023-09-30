@@ -18,7 +18,7 @@ The purpose of this Tech Journal Entry is to assist in the planning and preparin
 ### Config info for FW01
 
 * Network Adapters: <1xWAN>, <1xLAN>
-* IPs: WAN (*See "Network Assignments" REF chart), LAN = 10.0.5.2/24
+* IPs: (WAN = 10.0.17.110), (LAN = 10.0.5.2/24)
 * Hostname: "fw01-michael.michael.local"
 * Admin Account: (*See Password Mgr)
 
@@ -31,8 +31,6 @@ The purpose of this Tech Journal Entry is to assist in the planning and preparin
 * Hostname: "wks01-michael"
 * User Accounts: 
 
-> Additional Information Found here (<-- Make the link here)
-
 ### Config info for AD01
 
 * Network Adapter: (SYS-255 LAN)
@@ -40,7 +38,7 @@ The purpose of this Tech Journal Entry is to assist in the planning and preparin
 * Hostname: "ad01-michael"
 * User Accounts: "user.name-loc" >> (**Use Domain users when ADDS is set)
 
-> Additional Information Found here (<-- Make the link here)
+> Additional Information --> [here](https://github.com/ItsMmmike/SYS-255_Tech-Journal/wiki/Lab-02:-DNS---ADDS-Role) (Lab 02)
 
 ### Config info for DHCP01
 
@@ -49,7 +47,7 @@ The purpose of this Tech Journal Entry is to assist in the planning and preparin
 * Hostname: "dhcp01-michael"
 * User Accounts: <root> --> see Class Ref Page
 
-> Additional Information Found here (<-- Make the link here)
+> Additional Information Found Here --> ([CentOS Setup: Lab03](https://github.com/ItsMmmike/SYS-255_Tech-Journal/wiki/Lab-03:-Linux)) ([DHCP Setup: Lab04](https://github.com/ItsMmmike/SYS-255_Tech-Journal/wiki/Lab-04:-DHCP))
 
 ***
 
