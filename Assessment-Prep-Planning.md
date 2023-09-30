@@ -13,7 +13,7 @@ The purpose of this Tech Journal Entry is to assist in the planning and preparin
 
 ***
 
-## Useful Commands/Instructions
+## Network Config Information
 
 ### Config info for FW01
 
@@ -22,7 +22,7 @@ The purpose of this Tech Journal Entry is to assist in the planning and preparin
 * Hostname: "fw01-michael.michael.local"
 * Admin Account: (*See Password Mgr)
 
-> Additional Information Found here (<-- Make the link here)
+> Additional Information --> [Here](https://github.com/ItsMmmike/SYS-255_Tech-Journal/wiki/Lab-01%3A-Environment-Setup) (Lab 01)
 
 ### Config info for WKS01
 
@@ -56,6 +56,7 @@ The purpose of this Tech Journal Entry is to assist in the planning and preparin
 ## Plan of Action
 (list steps and procedures here)
 
-* Configure FW01
+1. Configure and setup FW01 (**Ref to LAB 01)
+2. Configure and setup WKS01
 
 
