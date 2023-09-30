@@ -51,5 +51,9 @@ The purpose of this Tech Journal Entry is to assist in the planning and preparin
 
 > Additional Information Found here (<-- Make the link here)
 
+## Plan of Action
+(list steps and procedures here)
+
+* Configure FW01
 
 
