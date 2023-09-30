@@ -15,7 +15,7 @@ The purpose of this Tech Journal Entry is to assist in the planning and preparin
 
 ## Useful Commands/Instructions
 
-### Config info for `FW01`
+### Config info for FW01
 
 * Network Adapters: <1xWAN>, <1xLAN>
 * IPs: WAN (*See "Network Assignments" REF chart), LAN = 10.0.5.2/24
@@ -24,7 +24,7 @@ The purpose of this Tech Journal Entry is to assist in the planning and preparin
 
 > Additional Information Found here (<-- Make the link here)
 
-### Config info for `WKS01`
+### Config info for WKS01
 
 * Network Adapter: (SYS-255 LAN)
 * IP: 10.0.5.100/24 >> (**Set to auto-config when DHCP is set)
@@ -33,7 +33,7 @@ The purpose of this Tech Journal Entry is to assist in the planning and preparin
 
 > Additional Information Found here (<-- Make the link here)
 
-### Config info for `AD01`
+### Config info for AD01
 
 * Network Adapter: (SYS-255 LAN)
 * IP: 10.0.5.5/24
@@ -42,7 +42,7 @@ The purpose of this Tech Journal Entry is to assist in the planning and preparin
 
 > Additional Information Found here (<-- Make the link here)
 
-### Config info for `DHCP01`
+### Config info for DHCP01
 
 * Network Adapter: (SYS-255 LAN)
 * IP: 10.0.5.3/24
