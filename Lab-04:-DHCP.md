@@ -2,8 +2,6 @@
 
 In this lab I configure the Linux DHCP service on “DHCP01” in order to better understand how this service works as well as how to install/manage this service within my network environment.
 
-### **== Page Currently WIP ==**
-
 ***
 
 ## Useful Commands/Instructions
