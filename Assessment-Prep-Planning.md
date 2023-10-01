@@ -65,4 +65,6 @@ The purpose of this Tech Journal Entry is to assist in the planning and preparin
 9. Domain Join WKS01 to AD01
 10. Configure + Setup DHCP01 (*See Lab 03)
 11. Configure DHCP Server on DHCP01 (*See Lab 04)
-12. Reconfigure WKS01 to use DHCP for IP config
+12. Reconfigure WKS01 to use DHCP for IP config (also verify this on WKS01)
+13. Secure SSH on DHCP01 (*See "Securing SSH" Week 4 Assignment)
+
