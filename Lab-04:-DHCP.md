@@ -100,7 +100,7 @@ Here we find the following messages:
 
 
 ### DHCP Release - What is this message and when would it show up?
-
+* While analyzing the Wireshark capture for this lab, I found that there was a packet labeled as "DHCP Release". Based on my findings online, the DHCP release message can be caused by the "ipconfig /release" command and is used by a DHCP client in order to tell the Server to release its IP address as well as its lease time. This can be helpful when trying to troubleshoot DHCP on a given device or workstation as this can allow for a new IP lease to be obtained via DHCP. Additional information can be found [here](https://www.geeksforgeeks.org/dynamic-host-configuration-protocol-dhcp/).
 
 ***
 
