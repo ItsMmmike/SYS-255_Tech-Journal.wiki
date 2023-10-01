@@ -30,14 +30,14 @@ The purpose of this Tech Journal Entry is to assist in the planning and preparin
 * Network Adapter: (SYS-255 LAN)
 * IP: 10.0.5.100/24 >> (**Set to auto-config when DHCP is set)
 * Hostname: "wks01-michael"
-* User Accounts: 
+* User Accounts: "user.name-loc" (local admin) >> (**Use Domain users when ADDS is set)
 
 ### Config info for AD01
 
 * Network Adapter: (SYS-255 LAN)
 * IP: 10.0.5.5/24
 * Hostname: "ad01-michael"
-* User Accounts: "user.name-loc" >> (**Use Domain users when ADDS is set)
+* User Accounts: "user.name-loc" (local admin) >> (**Use Domain users when ADDS is set)
 
 > Additional Information --> [here](https://github.com/ItsMmmike/SYS-255_Tech-Journal/wiki/Lab-02:-DNS---ADDS-Role) (Lab 02)
 
@@ -46,7 +46,7 @@ The purpose of this Tech Journal Entry is to assist in the planning and preparin
 * Network Adapter: (SYS-255 LAN)
 * IP: 10.0.5.3/24
 * Hostname: "dhcp01-michael"
-* User Accounts: <root> --> see Class Ref Page
+* User Accounts: <root> --> (**see Class Ref Page), **"Named" User Account (Add to "wheel"/Admin group)
 
 > Additional Information Found Here --> ([CentOS Setup: Lab03](https://github.com/ItsMmmike/SYS-255_Tech-Journal/wiki/Lab-03:-Linux)) ([DHCP Setup: Lab04](https://github.com/ItsMmmike/SYS-255_Tech-Journal/wiki/Lab-04:-DHCP))
 
