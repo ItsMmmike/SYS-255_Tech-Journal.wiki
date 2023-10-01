@@ -39,7 +39,7 @@ The purpose of this Tech Journal Entry is to assist in the planning and preparin
 * Hostname: "ad01-michael"
 * User Accounts: "user.name-loc" (local admin) >> (**Use Domain users when ADDS is set)
 
-> Additional Information --> [here](https://github.com/ItsMmmike/SYS-255_Tech-Journal/wiki/Lab-02:-DNS---ADDS-Role) (Lab 02)
+> Additional Information --> [Here](https://github.com/ItsMmmike/SYS-255_Tech-Journal/wiki/Lab-02:-DNS---ADDS-Role) (Lab 02)
 
 ### Config info for DHCP01
 
