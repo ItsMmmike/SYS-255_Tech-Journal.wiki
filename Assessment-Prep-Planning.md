@@ -53,9 +53,16 @@ The purpose of this Tech Journal Entry is to assist in the planning and preparin
 ***
 
 ## Plan of Action
-(list steps and procedures here)
 
-1. Configure and setup FW01 (**Ref to LAB 01)
-2. Configure and setup WKS01
-
-
+1. Configure + Setup FW01 (*See Lab 01)
+2. Configure + Setup WKS01 --> (use initial config IP)
+3. Use WKS01 to finalize setup of FW01 (Web Interface)
+4. Configure + Setup AD01 (*See Lab 02)
+5. Implement AD + Promote AD01 to DC
+6. Add in necessary AD Domain Users and Admin Accounts
+7. Implement DNS + Add in A/PTR Records for FW01, AD01, WKS01, and DHCP01
+8. Configure AD01 as the Network's DNS Server (WKS01 and DHCP01 should point here for DNS)
+9. Domain Join WKS01 to AD01
+10. Configure + Setup DHCP01 (*See Lab 03)
+11. Configure DHCP Server on DHCP01 (*See Lab 04)
+12. Reconfigure WKS01 to use DHCP for IP config
