@@ -90,9 +90,13 @@ Here we find the following messages:
 ## Useful Tech Terms
 
 ### What is a Daemon in Linux? - (Why is the service called "dhcpd" vs "dhcp")
+* Based on my brief search, I found that a Linux [Daemon](https://www.techtarget.com/whatis/definition/daemon) is a type of program or service that runs as a background process (not interactive). Daemons are similar to Services on a Windows Computer, however the main difference is that Daemons were used in Unix systems and has been incorporated into many Linux systems today. Daemons can have multiple important purposes such as handling administrative tasks on the system, keeping track of time, and running various other services such as DHCP (This is why the Linux DHCP service is called "dhcpd" or "dhcp Daemon").
 
 
 ### BOOTP - What is it and when would we use this?
+* [BOOTP](https://www.geeksforgeeks.org/bootstrap-protocol-bootp/) or Bootstrap Protocol is a network protocol that is used to provide client network devices with their own unique IP addresses. BOOTP uses TFTP and UDP in order to facilitate requests and responses and was used in environments where host devices request to use a specific/static IP address on a given network. Today BOOTP is largely replaced by DHCP since it requires manual configuration of IP addresses for host devices as well as the fact that BOOTP does not support temporary leasing of IP addresses. (Additionally, DHCP offers more flexibility overall when it comes to configuring and assigning IP leases when compared to using BOOTP).
+
+
 
 
 ### DHCP Release - What is this message and when would it show up?
