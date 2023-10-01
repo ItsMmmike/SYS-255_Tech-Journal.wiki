@@ -9,7 +9,8 @@ The purpose of this Tech Journal Entry is to assist in the planning and preparin
 
 ## Network Diagram
 
-(Network Diagram Here)
+![image](https://github.com/ItsMmmike/SYS-255_Tech-Journal/assets/113321364/9eef4ad9-22db-4d38-ba02-301391c86a13)
+
 
 ***
 
