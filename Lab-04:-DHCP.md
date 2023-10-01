@@ -33,18 +33,57 @@ The end result should look like this:
 
 ### Starting up and rebooting the DHCP Server
 In order to start up the DHCP Server, run the command:
-* `systemctl start dhcpd`
+* `systemctl start dhcpd` ("systemctl start" is used to start up a given service)
+* Additionally, the `systemctl status dhcpd` command can be used to verify the status of the dhcpd service (*As shown below vv).
 
-
+![image](https://github.com/ItsMmmike/SYS-255_Tech-Journal/assets/113321364/967cd89b-22e5-4aaa-8180-7045a34452ed)
 
 > Note: The `systemctl restart <service_name_here>` command is useful for restarting a service if it has stopped or if you need to update a service's config.
 
 ### How to enable the DHCP service to start up on boot
 
+After confirming that the dhcpd service is configured and running properly, we now need to ensure that this service is enabled to start on boot.
+This is important since services that aren't enabled on boot will be unable to start up when the system gets rebooted.
+
+Use the following command to enable the dhcpd service to start on boot:
+* `systemctl enable dhcpd`
+
+
 ### Configuring a new firewall rule to allow DHCP traffic
 
+Lastly, we need to configure the firewall on `DHCP01` to allow incoming DHCP requests in order for the dhcp server to be able to respond to its client devices. To do this, we'll be using the `firewall-cmd` utility:
+* `firewall-cmd --list-all` - Used to verify the current firewall configuration on CentOS
+* `firewall-cmd --add-service=dhcp --permanent` - Adds the dhcp service through the firewall, and the "--permanent" flag is used to ensure that this change applies upon next reboot
+* `firewall-cmd --reload` - Reloads the system's firewall, useful for updating the firewall in the event of a config change
 
-### Wireshark and DHCP
+> Note: Current services allowed through the firewall are listed in the "services" field after running "firewall-cmd --list-all".
+
+### Updating WkS01 to use DHCP
+In order for WKS01 to request and retrieve an IP address from DHCP01, we need to modify the IPv4 settings on WKS01 to obtain both its IP address and DNS information automatically (which configure WKS01 to use DHCP).
+
+![image](https://github.com/ItsMmmike/SYS-255_Tech-Journal/assets/113321364/0a288d3b-6638-4194-9b10-f884ec012a79)
+
+Next, we can verify if we are using the DHCP01 as our DHCP server by running `ipconfig /all` in Cmd/PowerShell.
+
+We can renew our DHCP lease by typing the following commands in Cmd/PowerShell on WKS01:
+* `ipconfig /release` - Releases the current IP config lease
+* `ipconfig /renew` - Renews the IP lease, allowing for WKS01 to request a new IP lease
+* `ipconfig /all` - Used to show the current IP configuration on WKS01 and can help to verify if DHCP is working properly
+
+
+### Using Wireshark to verify DHCP functionality
+The exchange between WKS01 and DHCP01 can be observed via Wireshark as shown below:
+
+![image](https://github.com/ItsMmmike/SYS-255_Tech-Journal/assets/113321364/4c485759-5074-435b-a686-caa115de4b23)
+
+Here we find the following messages:
+* `DHCP Release` - DHCP message sent by the client device, tells the DHCP server to end its IP lease and which allows the IP to be re-allocated to another lease.
+* `DHCP Discover` - DHCP broadcast message sent by the client device, used to locate the DHCP server on a given network.
+* `DHCP Offer` - DHCP message sent the DHCP server, tells the client device what IPs are available to be leased.
+* `DHCP Request` - DHCP message sent by the client device, tells the DHCP server which IP it would like to request.
+* `DHCP ACK` - DHCP message sent by the DHCP server, tells the client device that the request message was processed and that they are given their IP lease.
+
+> Additionally, we can verify this exchange on DHCP01 by viewing the log files. This can be found using: `sudo cat /var/log/messages | grep <hostname_of_DHCPclient_device>`
 
 ***
 
@@ -64,7 +103,7 @@ In order to start up the DHCP Server, run the command:
 ## Any Problems?
 
 ### "abrt-cli status timed out" Error
-Upon login to dhcp01 as my user account, I found that I encountered an error that stated "abrt-cli status timed out" (<-- insert link here)
+Upon login to DHCP01 as my user account, I found that I encountered an error that stated "abrt-cli status timed out" (<-- insert link here)
 Based on a brief search, I found that this error occurs when "abrt" or the "automatic bug reporting tool" service was unable to start up properly. 
 
 * In order to resolve this error, I found that rebooting the system was sufficient in removing the error message. To reboot a CentOS system you can press "`CTRL + Alt + Del`". After rebooting, I found that the error message was no longer there and the system was working normally.
