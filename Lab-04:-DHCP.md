@@ -17,13 +17,27 @@ In order to install the DHCP service onto our CentOS system, run the following c
 
 ### DHCP config file setup
 
+After successfully downloading DHCP, we now need to setup the config file for the dhcpd service. To do this, change the user into a root session by using `sudo -i` then use either `vi`, `vim`, or any other text editor of choice to modify the config file located at `/etc/dhcp/dhcpd.conf/`.
 
-* (Add additional information on setting default + max lease time here)
+The end result should look like this:
+
+![image](https://github.com/ItsMmmike/SYS-255_Tech-Journal/assets/113321364/369efb4f-d92f-4db4-8faf-2b5ae1263b9f)
+
+* After entering in the necessary config information, be sure to save using `:wq` to save changes and quit the text editor (if using vi/vim).
+
+> Note: Additional information on configuring dhcp options such as default lease and max lease time can be found in the dhcpd `man` page (use `man dhcpd`) 
+> (**Also, See Screenshot Below vv)
+
+![image](https://github.com/ItsMmmike/SYS-255_Tech-Journal/assets/113321364/3482ca0e-82af-48e7-b64f-96062fba2300)
+
 
 ### Starting up and rebooting the DHCP Server
 In order to start up the DHCP Server, run the command:
 * `systemctl start dhcpd`
 
+
+
+> Note: The `systemctl restart <service_name_here>` command is useful for restarting a service if it has stopped or if you need to update a service's config.
 
 ### How to enable the DHCP service to start up on boot
 
