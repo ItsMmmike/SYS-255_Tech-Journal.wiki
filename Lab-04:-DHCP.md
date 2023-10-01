@@ -36,7 +36,14 @@ In order to start up the DHCP Server, run the command:
 
 ## Useful Tech Terms
 
-### (Useful Tech Terms Here)
+### What is a Daemon in Linux? - (Why is the service called "dhcpd" vs "dhcp")
+
+
+### BOOTP - What is it and when would we use this?
+
+
+### DHCP Release - What is this message and when would it show up?
+
 
 ***
 
