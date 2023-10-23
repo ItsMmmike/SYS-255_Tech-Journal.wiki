@@ -21,6 +21,24 @@ In this lab, we learn how to set-up and configure a Win Server 2019 Core box to 
 
 
 ### How to Map a Network Share to a Drive Letter Using Group Policy
+1. In order to Map a Network share to a Drive letter using a GPO, we first need to make sure that the Network Share has been created and shared to the necessary users/groups.
+> To do this, please refer to the info above in "Creating a New Network Share using Server Manager".
+
+2. After creating the network share, navigate to Active Directory Users and Computers and add a new "Shared Folder" (using the UNC of the Net Share) object to the necessary OU.
+
+3. Next, we need to create and configure a new GPO for the Network Drive Share:
+> Make sure that the correct security group permissions are applied before continuing!
+* After creating the GPO, Select Edit
+* User config > Windows Settings > Drive Maps (General) > Right-Click > "New" > "Mapped Drive"
+* Action --> "Update" (Dropdown Selection)
+* Enter Network Drive UNC Path --> "Location"
+* Check "Reconnect" and Select a Name for the Drive w/ "Label As"
+* For "Drive Letter", Select the drive letter to assign to your Network Drive
+* Select "Apply"
+* Next, Navigate to the "Drive Maps (Common)" Tab
+...
+
+
 
 [link to source](https://v2cloud.com/tutorials/how-to-map-network-drives-with-group-policy-gpo)
 [Link to additional source](https://activedirectorypro.com/map-network-drives-with-group-policy/)
