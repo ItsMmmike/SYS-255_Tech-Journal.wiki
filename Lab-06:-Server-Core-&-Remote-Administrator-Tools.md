@@ -16,13 +16,14 @@ In this lab, we learn how to set-up and configure a Win Server 2019 Core box to 
 
 ### Time command
 In order to get the current time on a given Windows OS workstation, you can use the `time` command. 
-> `time` - Provides the current time, then prompts user to input a new time (syntax: [<HH>[:<MM>[:<SS>]] [am|pm]]] )
-> `time /t - Provides the current time (with no additional prompts)
+* `time` - Provides the current time, then prompts user to input a new time (syntax: [<HH>[:<MM>[:<SS>]] [am|pm]]] )
+* `time /t` - Provides the current time (with no additional prompts)
 
 ** This is useful for determining if your servers are out of sync with the current time (if so, reboot system if available)
-* Additional information can be found (here)[https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/time].
+> Additional information can be found [here](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/time),
 
-###
+### Shutdown/Reboot command
+
 
 
 ***
