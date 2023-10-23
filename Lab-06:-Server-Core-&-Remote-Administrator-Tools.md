@@ -21,7 +21,7 @@ In this lab, we learn how to set-up and configure a Win Server 2019 Core box to 
 ### How to Map a Network Share to a Drive Letter Using Group Policy
 
 [link to source](https://v2cloud.com/tutorials/how-to-map-network-drives-with-group-policy-gpo)
-
+[Link to additional source](https://activedirectorypro.com/map-network-drives-with-group-policy/)
 
 
 ### Time command
