@@ -6,13 +6,18 @@ In this lab, we learn how to set-up and configure a Win Server 2019 Core box to 
 
 ## Useful Commands/Instructions
 
-### (Commands/Instructions here)
+### How to Setup Windows Server Core
+
+
+### How to Configure RSAT to Remotely Manager Servers
 
 ***
 
 ## Useful Tech Terms
 
-### (Useful Tech Terms Here)
+### Windows Server Core (2019)
+
+
 
 ***
 
