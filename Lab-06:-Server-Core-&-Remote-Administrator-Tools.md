@@ -17,6 +17,13 @@ In this lab, we learn how to set-up and configure a Win Server 2019 Core box to 
 
 ### Creating a New Network Share Using Server Manager
 
+
+### How to Map a Network Share to a Drive Letter Using Group Policy
+
+[link to source](https://v2cloud.com/tutorials/how-to-map-network-drives-with-group-policy-gpo)
+
+
+
 ### Time command
 In order to get the current time on a given Windows OS workstation, you can use the `time` command. 
 * `time` - Provides the current time, then prompts user to input a new time (syntax: [<HH>[:<MM>[:<SS>]] [am|pm]]] )
