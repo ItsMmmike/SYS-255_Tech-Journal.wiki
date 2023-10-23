@@ -14,6 +14,9 @@ In this lab, we learn how to set-up and configure a Win Server 2019 Core box to 
 
 ### Configuring the FS Role for Server Core (RSAT)
 
+
+### Creating a New Network Share Using Server Manager
+
 ### Time command
 In order to get the current time on a given Windows OS workstation, you can use the `time` command. 
 * `time` - Provides the current time, then prompts user to input a new time (syntax: [<HH>[:<MM>[:<SS>]] [am|pm]]] )
@@ -32,6 +35,8 @@ In order to get the current time on a given Windows OS workstation, you can use 
 
 ### Windows Server Core (2019)
 
+
+### UNC File Path
 
 ***
 
