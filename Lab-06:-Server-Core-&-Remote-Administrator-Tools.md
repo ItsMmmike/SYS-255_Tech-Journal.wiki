@@ -11,6 +11,20 @@ In this lab, we learn how to set-up and configure a Win Server 2019 Core box to 
 
 ### How to Configure RSAT to Remotely Manager Servers
 
+
+### Configuring the FS Role for Server Core (RSAT)
+
+### Time command
+In order to get the current time on a given Windows OS workstation, you can use the `time` command. 
+> `time` - Provides the current time, then prompts user to input a new time (syntax: [<HH>[:<MM>[:<SS>]] [am|pm]]] )
+> `time /t - Provides the current time (with no additional prompts)
+
+** This is useful for determining if your servers are out of sync with the current time (if so, reboot system if available)
+* Additional information can be found (here)[https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/time].
+
+###
+
+
 ***
 
 ## Useful Tech Terms
@@ -18,7 +32,9 @@ In this lab, we learn how to set-up and configure a Win Server 2019 Core box to 
 ### Windows Server Core (2019)
 
 
-
 ***
 
 ## Any Problems?
+
+### AD02 Server Unable to Connect to FS01 Server Core
+After closer inspection, I determined that this issue is most likely due to the server times being out of sync (AD02 = Correct current time, FS01 = 2 hours behind?). I was able to determine this issue using the `time /t` command in CMD. In order to fix this problem, I decided to reboot FS01
