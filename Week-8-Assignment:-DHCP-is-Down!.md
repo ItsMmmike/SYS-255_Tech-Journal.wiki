@@ -1,18 +1,20 @@
 ## Summary
 
-In this assignment, we troubleshoot a Critical Help Desk Ticket where our network environment's DHCP Server suddenly and catastrophically goes down. In order to resolve this issue, we wil
+In this assignment, I troubleshoot a Critical Help Desk Ticket where my network environment's DHCP Server suddenly and catastrophically goes down. In order to resolve this issue, I deployed and configured a DHCP server onto FS01 to work exactly the same as the previous DHCP server.
 
 ***
 
 ## Useful Commands/Instructions
 
-### (Commands/Instructions here)
+### Installing the DHCP Role onto FS01
+
+### Configuring RSAT on AD02 to Manage DHCP Remotely on FS01
 
 ***
 
 ## Useful Tech Terms
 
-### (Useful Tech Terms Here)
+### (**add note about temporary fix with Static IP Addressing, at least until we get DHCP working again)
 
 ***
 
