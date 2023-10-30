@@ -11,6 +11,8 @@ In this lab we setup the “WEB10” VM and learn how to configure a Linux Apach
 
 ### How to Change the Apache Default Web Page
 
+### How to Install PHP
+
 ### Linux Domain Join
 
 
@@ -19,7 +21,10 @@ In this lab we setup the “WEB10” VM and learn how to configure a Linux Apach
 
 ## Useful Tech Terms
 
-### (Useful Tech Terms Here)
+### What is an Apache Web Server?
+
+### What is PHP? (And what is it used for?)
+
 
 ***
 
