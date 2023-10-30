@@ -9,6 +9,8 @@ In this lab we setup the “WEB01” VM and learn how to configure a Linux Apach
 
 ### How to Create a Basic HTML File
 
+[Source Used for basic HTML file configuration/formatting](https://www.w3schools.com/html/html_basic.asp) 
+
 ### How to Change the Apache Default Web Page
 
 ### How to Install PHP
