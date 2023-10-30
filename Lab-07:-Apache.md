@@ -13,6 +13,9 @@ In this lab we setup the “WEB10” VM and learn how to configure a Linux Apach
 
 ### How to Install PHP
 
+### Simple PHP Script
+(provide example script and explanation on how to use script here)
+
 ### Linux Domain Join
 
 
