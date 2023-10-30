@@ -7,7 +7,13 @@ In this lab we setup the “WEB10” VM and learn how to configure a Linux Apach
 
 ### Installing Apache Web Server on Linux (CentOS)
 
+### How to Create a Basic HTML File
+
+### How to Change the Apache Default Web Page
+
 ### Linux Domain Join
+
+
 
 ***
 
