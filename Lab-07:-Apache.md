@@ -28,7 +28,7 @@ Once `realmd` is installed, we can use the following command to join our Linux S
 
 > **Note: Make sure that the Time Zones are synced between the Linux and Windows AD systems
 
-> **Additional Note: We can use the `realm list` command to verify that the Linux system is joined to the domain.
+> **Additional Note: We can also use the `realm list` command to verify that the Linux system is joined to the domain.
 
 ### Logging in as a Domain User on Linux
 After joining a Linux Workstation to a domain using `realmd`, we are able to `SSH` to access the system. This works as follows (on a Windows System using CMD/PowerShell):
