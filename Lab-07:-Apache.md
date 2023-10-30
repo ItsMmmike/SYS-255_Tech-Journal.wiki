@@ -8,6 +8,22 @@ In this lab we setup the “WEB01” VM and learn how to configure a Linux Apach
 ## Useful Commands/Instructions
 
 ### Installing Apache Web Server on Linux (CentOS)
+In order to install the Apache Web Server onto Linux, we can use the following command:
+* `sudo yum install httpd`
+> **(You may also want to run `sudo yum update` before installing Apache to make sure that installed packages on the system are up to date)
+
+> **Additional Note: Make sure to disable remote root SSH access into the system before bringing the Web Server online as this presents a security flaw.
+
+Following the Apache/Httpd install, we need to configure a firewall rule to allow both HTTP and HTTPS traffic in/out of our web server.
+
+
+Next, we need to enable `httpd` on startup and start the service, this can be configured using the following commands:
+* `systemctl enable httpd` (*Enables the `httpd` service on start up)
+* `systemctl start httpd` (*Starts the `httpd` web server service)
+
+> **Lastly, we can use `systemctl status httpd` to verify that the web server is up and running.
+
+** Make sure to
 
 ### How to Create a Basic HTML File
 
