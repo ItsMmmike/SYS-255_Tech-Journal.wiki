@@ -1,4 +1,5 @@
 ## Summary
+In this lab we setup the “WEB10” VM and learn how to configure a Linux Apache Web Server. Additionally we review how to secure SSH access onto our Linux box as well as learn how to domain join a Linux system into our AD.
 
 ***
 
