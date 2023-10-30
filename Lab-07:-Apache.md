@@ -14,16 +14,19 @@ In order to install the Apache Web Server onto Linux, we can use the following c
 
 > **Additional Note: Make sure to disable remote root SSH access into the system before bringing the Web Server online as this presents a security flaw.
 
+### Configure new firewall rules to allow HTTP and HTTPS traffic
 Following the Apache/Httpd install, we need to configure a firewall rule to allow both HTTP and HTTPS traffic in/out of our web server.
+* `firewall-cmd --list-all` - Used to verify the current firewall configuration on CentOS/RHEL.
+* `firewall-cmd --add-service=HTTP --permanent` - Adds the HTTP service through the firewall and "--permanent" ensures that this rule applies on next reboot.
+* `firewall-cmd --add-service=HTTPS --permanent` - Adds the HTTPS service through the firewall and ensures that the rule applies on next reboot.
+* `firewall-cmd --reload` - Reloads/updates the current firewall config (useful for config changes)
 
-
+### Enable the httpd service to start up on boot
 Next, we need to enable `httpd` on startup and start the service, this can be configured using the following commands:
 * `systemctl enable httpd` (*Enables the `httpd` service on start up)
 * `systemctl start httpd` (*Starts the `httpd` web server service)
 
 > **Lastly, we can use `systemctl status httpd` to verify that the web server is up and running.
-
-** Make sure to
 
 ### How to Create a Basic HTML File
 
