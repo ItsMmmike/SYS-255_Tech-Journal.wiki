@@ -18,6 +18,10 @@ In this lab we setup the “WEB01” VM and learn how to configure a Linux Apach
 
 ### Linux Domain Join
 
+In order to join a Linux system to a Windows AD Domain, we first need to install `realmd` (and various other dependent utilities). To install `realmd` on a CentOS/Red Hat system, use the following command:
+
+* `sudo yum install -y realmd samba samba-common oddjob oddjob-mkhomedir sssd`
+
 
 
 ***
