@@ -30,14 +30,44 @@ Next, we need to enable `httpd` on startup and start the service, this can be co
 
 ### How to Create a Basic HTML File
 
-[Source Used for basic HTML file configuration/formatting](https://www.w3schools.com/html/html_basic.asp) 
+```
+<!DOCTYPE html>
+<html>
+<body>
+
+<p>Example text here</p>
+
+</body>
+</html>
+```
+
+[Additional information for basic HTML file configuration/formatting](https://www.w3schools.com/html/html_basic.asp) 
 
 ### How to Change the Apache Default Web Page
+In order to change the default web page on an Apache Server, first navigate to `/etc/httpd/conf.d/`, then use vim to edit the `welcome.conf` and comment out all of the necessary lines to disable the default web page.
+
+Following this, we can then add our own web page. To do this, first navigate to `/etc/www/html`, then create a new file called `index.html` using a text editor such as `vim`.
+
 
 ### How to Install PHP
 To install PHP, run the following command: `yum install -y php`
 
 ### Simple PHP Script
+```
+<?php
+echo "Hello SYS-255 (Test PHP)</br>";
+for($x=1; $x <= 10; $x++)
+{
+       echo "X is now: $x</br>";
+}
+?>
+```
+The following script above is used to demonstrate a basic looping program created using php. To create this script, navigate to `/var/www/html/` and create a new file named 'index.php' using `vim` or `nano`.
+
+
+This file (`index.php`) is placed in the `/var/www/html/` directory, which enables this program to be accessible on the web server. Below we can see our program being executed on `http://web01-name/index.php`
+
+![image](https://github.com/ItsMmmike/SYS-255_Tech-Journal/assets/113321364/c6571601-55ea-4f47-8317-586b761a5044)
 
 
 ### Linux Domain Join
