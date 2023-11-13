@@ -35,9 +35,10 @@ Next, we need to enable `httpd` on startup and start the service, this can be co
 ### How to Change the Apache Default Web Page
 
 ### How to Install PHP
+To install PHP, run the following command: `yum install -y php`
 
 ### Simple PHP Script
-(provide example script and explanation on how to use script here)
+
 
 ### Linux Domain Join
 
